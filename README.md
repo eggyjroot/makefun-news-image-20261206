@@ -9,8 +9,8 @@ Entry for the make.fun bounty `news-image-20261206` ($100, 50 places paid,
 ends Tue Dec 8 2026 00:00 UTC).
 
 `main.py` copies the bundled `entry.png` to `/output/entry.png`. The image
-(v12, night edition, updated Sunday 18:10 UTC) is a 1024x1024 front-page
-news grid ("The Sunday Ledger") dated **Sunday 6 December 2026** with **44 dated
+(v13, night edition, updated Sunday 22:10 UTC) is a 1024x1024 front-page
+news grid ("The Sunday Ledger") dated **Sunday 6 December 2026** with **48 dated
 stories across 6 continents and 17 pictured scenes**, every story
 source-tagged and confidence-tagged (CONFIRMED / REPORTED / CLAIM /
 OFFICIAL):
