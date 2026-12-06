@@ -9,8 +9,8 @@ Entry for the make.fun bounty `news-image-20261206` ($100, 50 places paid,
 ends Tue Dec 8 2026 00:00 UTC).
 
 `main.py` copies the bundled `entry.png` to `/output/entry.png`. The image
-(v8, late edition, updated Sunday 16:00 UTC) is a 1024x1024 numbered news
-grid ("The Sunday Ledger") dated **Sunday 6 December 2026** with **48 dated
+(v10, late edition, updated Sunday 16:30 UTC) is a 1024x1024 front-page
+news grid ("The Sunday Ledger") dated **Sunday 6 December 2026** with **48 dated
 stories across 6 continents and 17 pictured scenes**, every story
 source-tagged and confidence-tagged (CONFIRMED / REPORTED / CLAIM /
 OFFICIAL / SCHEDULED):
@@ -26,17 +26,17 @@ OFFICIAL / SCHEDULED):
 - **Map:** schematic world map with numbered pins matching story
   numbers, plus a Middle East zoom (Gaza, Jerusalem, Cyprus, Doha,
   Abu Dhabi, Hormuz).
-- **Big-number strip:** 5 tankers Iran says hit · 61 seats Eisenkot
-  needs · 39.1% Barrow (89.6% counted) · 26 seats = Cyprus majority ·
-  +1.672s F1 winning margin · 12 killed in Ukraine strikes.
+- **Day-in-Numbers rail:** 25,521 Barrow lead in votes · 47 seats
+  Eisenkot holds · 5 tankers Iran says hit · 12 killed in Ukraine
+  strikes · +1.672s F1 winning margin · 26 seats = N. Cyprus majority.
 - **Cards 4–12 (all pictured):** Ukraine strikes (12 killed, Kaniv dam)
-  · The Gambia (Barrow 39.1% vs Darboe 35.2% with 89.6% counted at
-  14:56 GMT; no IEC declaration yet — share bars drawn) · Pakistan Reko
+  · The Gambia (Barrow 39.0% leads by 25,521 votes, 45 of 53 counted;
+  no IEC declaration yet — share bars drawn) · Pakistan Reko
   Diq (8 hostages killed, 7 attackers killed) · F1 finale (official:
   Verstappen 1:27:36.635 beats Piastri by 1.672s after a lap-57 pass;
   champion Antonelli 3rd — Formula1.com/Reuters) · Chess Game 10 LIVE in
   Geneva (Petrov's Defence; Sindarov leads Gukesh 5.5–3.5) · Northern
-  Cyprus (polls closed 15:00 UTC; 227,642 voters, 998 boxes; count under
+  Cyprus (polls closed 16:00 UTC; 227,642 voters, 998 boxes; count under
   way, CTP needs 26 of 50 seats) · Ladakh (Congress 50 seats, BJP 20) ·
   Wall Street 23/5 trading opens Mon 02:00 UTC · South China Sea
   water-cannon clash condemned by the US.
@@ -50,13 +50,13 @@ OFFICIAL / SCHEDULED):
   pictured in a numbered thumbnail strip.
 - **Timeline (UTC):** 07:54 IDF announces Hamas chief killed · 10:46
   Ebola workers killed · 14:00 Chess Game 10 live · 14:29 Verstappen
-  wins F1 · 14:56 Gambia 89.6% counted · 15:00 Cyprus polls close ·
+  wins F1 · 16:30 Gambia 45 of 53 counted · 16:00 Cyprus polls close ·
   22:00 Eisenkot deadline · Mon 02:00 Wall St 23/5 opens.
 - **Ticker 45–48:** BOJ signals 1.5% hike for Dec 17–18 · Barcelona
   4–1 Celta Vigo (Sat) · Fort Hood shooter executed, first US military
   execution since 1961 (Sat) · UNESCO adds India to henna heritage
   list (Dec 3).
-- **DATE CHECK box** on the page: Gambia no IEC declaration by 16:00
+- **DATE CHECK box** on the page: Gambia no IEC declaration by 16:30
   UTC · Cyprus count under way, no seats declared · Chess Game 10 live
   at press time · F-16 downed Fri 4 Dec, probe ongoing (not a Sunday
   event) · Reko Diq attack Fri night–Sat, reported Sun · SCS
@@ -66,9 +66,9 @@ OFFICIAL / SCHEDULED):
   20,000+ tents) · Fujian tunnel fire + US jobs report (4 Dec)
   excluded.
 
-`compose_v8.py` rebuilds `entry-v8.png` from the bundled illustrations
+`compose_v10.py` rebuilds `entry-v10.png` from the bundled illustrations
 in `assets/` (AI-generated, no copied photos); `entry.png` is a byte
-copy of `entry-v8.png`. All text is rendered with Pillow, never
+copy of `entry-v10.png`. All text is rendered with Pillow, never
 overlaid on people; card images use contain-blur framing with captions
 below the frame so no subject or face is cut. Output is deterministic:
 two runs are byte-identical (1024x1024 PNG, under 1 MiB).
